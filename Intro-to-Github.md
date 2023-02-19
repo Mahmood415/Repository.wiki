@@ -1,0 +1,1 @@
+Introduction to GitHub. This will contain all the features that GitHub has on its platform. This is documentation. This acts as a trial for a run on using GitHub.
